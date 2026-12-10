@@ -1,0 +1,112 @@
+{
+  "documents": [
+    {
+      "document_id": "visitor-faq",
+      "path": "museum/current/visit.txt",
+      "current_revision": "r2",
+      "revisions": {
+        "r1": [
+          "VISITOR FAQ",
+          "The observatory closes at 5 p.m."
+        ],
+        "r2": [
+          "VISITOR FAQ",
+          "The observatory closes at 7 p.m."
+        ]
+      }
+    },
+    {
+      "document_id": "draft-faq",
+      "path": "museum/drafts/visit.txt",
+      "current_revision": "r2",
+      "revisions": {
+        "r2": [
+          "VISITOR FAQ",
+          "The observatory closes at 7 p.m."
+        ]
+      }
+    }
+  ],
+  "citations": [
+    {
+      "id": "current-answer",
+      "expected_document_id": "visitor-faq",
+      "expected_path": "museum/current/visit.txt",
+      "mode": "live",
+      "snapshot_revision": null,
+      "source": {
+        "document_id": "visitor-faq",
+        "path": "museum/current/visit.txt",
+        "revision": "r2",
+        "start_line": 2,
+        "quote_lines": [
+          "The observatory closes at 7 p.m."
+        ]
+      }
+    },
+    {
+      "id": "cached-live-answer",
+      "expected_document_id": "visitor-faq",
+      "expected_path": "museum/current/visit.txt",
+      "mode": "live",
+      "snapshot_revision": null,
+      "source": {
+        "document_id": "visitor-faq",
+        "path": "museum/current/visit.txt",
+        "revision": "r1",
+        "start_line": 2,
+        "quote_lines": [
+          "The observatory closes at 5 p.m."
+        ]
+      }
+    },
+    {
+      "id": "archived-replay",
+      "expected_document_id": "visitor-faq",
+      "expected_path": "museum/current/visit.txt",
+      "mode": "snapshot",
+      "snapshot_revision": "r1",
+      "source": {
+        "document_id": "visitor-faq",
+        "path": "museum/current/visit.txt",
+        "revision": "r1",
+        "start_line": 2,
+        "quote_lines": [
+          "The observatory closes at 5 p.m."
+        ]
+      }
+    },
+    {
+      "id": "missing-revision",
+      "expected_document_id": "visitor-faq",
+      "expected_path": "museum/current/visit.txt",
+      "mode": "live",
+      "snapshot_revision": null,
+      "source": {
+        "document_id": "visitor-faq",
+        "path": "museum/current/visit.txt",
+        "revision": null,
+        "start_line": 2,
+        "quote_lines": [
+          "The observatory closes at 7 p.m."
+        ]
+      }
+    },
+    {
+      "id": "same-title-wrong-file",
+      "expected_document_id": "visitor-faq",
+      "expected_path": "museum/current/visit.txt",
+      "mode": "live",
+      "snapshot_revision": null,
+      "source": {
+        "document_id": "draft-faq",
+        "path": "museum/drafts/visit.txt",
+        "revision": "r2",
+        "start_line": 2,
+        "quote_lines": [
+          "The observatory closes at 7 p.m."
+        ]
+      }
+    }
+  ]
+}
